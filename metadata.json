@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne RP",
+  "description": "Google Gemini minimalist qorong'i uslubidagi AI roleplay chat, personaj va user persona boshqaruv ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

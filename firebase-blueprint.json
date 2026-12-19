@@ -1,0 +1,72 @@
+{
+  "entities": {
+    "Character": {
+      "title": "Character",
+      "description": "Roleplay AI personaj profili va sozlamalari",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Egasi UID" },
+        "name": { "type": "string", "description": "Personaj ismi" },
+        "bio": { "type": "string", "description": "Qisqa tavsif (50 so'zgacha)" },
+        "firstGreeting": { "type": "string", "description": "Birinchi salomlashish (300 so'zgacha)" },
+        "personality": { "type": "string", "description": "Xarakter tavsifi (5000 so'zgacha)" },
+        "scenario": { "type": "string", "description": "Ssenariy (3000 so'zgacha)" },
+        "exampleDialogues": { "type": "string", "description": "Namuna dialoglar (4000 so'zgacha)" },
+        "systemPrompt": { "type": "string", "description": "Qat'iy tizim ko'rsatmasi (4000 so'zgacha)" },
+        "tags": { "type": "array", "description": "11 tagacha rol teglari" },
+        "speakingStyle": { "type": "string", "description": "Nutq uslubi" },
+        "tone": { "type": "string", "description": "Ohang" },
+        "temperature": { "type": "number", "description": "Temperatura (0.00 - 2.00)" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "name", "bio", "firstGreeting", "personality", "scenario", "exampleDialogues", "systemPrompt", "tags", "speakingStyle", "tone", "temperature", "createdAt", "updatedAt"]
+    },
+    "UserPersona": {
+      "title": "UserPersona",
+      "description": "Foydalanuvchining roleplay profili",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Egasi UID" },
+        "name": { "type": "string", "description": "Profil ismi" },
+        "tags": { "type": "array", "description": "9 tagacha teglar" },
+        "personality": { "type": "string", "description": "Shaxsiyat tavsifi (6000 so'zgacha)" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "name", "tags", "personality", "createdAt", "updatedAt"]
+    },
+    "ChatMessage": {
+      "title": "ChatMessage",
+      "description": "Personaj bilan chat xabari",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Egasi UID" },
+        "characterId": { "type": "string", "description": "Personaj ID" },
+        "personaId": { "type": "string", "description": "Faol persona ID" },
+        "role": { "type": "string", "enum": ["user", "model"], "description": "Xabar roli" },
+        "content": { "type": "string", "description": "Xabar matni" },
+        "status": { "type": "string", "enum": ["completed", "stopped", "incomplete", "error"], "description": "Yakunlanish holati" },
+        "greeting": { "type": "boolean", "description": "Birinchi salomlashish ekanligi" },
+        "timestampMillis": { "type": "integer", "description": "Tartiblash vaqti (ms)" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "characterId", "role", "content", "status", "greeting", "timestampMillis", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}/characters/{characterId}": {
+      "schema": { "$ref": "#/entities/Character" },
+      "description": "Foydalanuvchiga tegishli personajlar kolleksiyasi"
+    },
+    "/users/{userId}/personas/{personaId}": {
+      "schema": { "$ref": "#/entities/UserPersona" },
+      "description": "Foydalanuvchiga tegishli User Persona profillari"
+    },
+    "/users/{userId}/chats/{characterId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessage" },
+      "description": "Personaj bilan olib borilgan suhbat xabarlari"
+    }
+  }
+}
