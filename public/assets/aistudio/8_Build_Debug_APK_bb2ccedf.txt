@@ -1,0 +1,718 @@
+﻿2026-12-19T09:17:09.3418174Z ##[debug]Evaluating condition for step: 'Build Debug APK'
+2026-12-19T09:17:09.3419968Z ##[debug]Evaluating: success()
+2026-12-19T09:17:09.3420477Z ##[debug]Evaluating success:
+2026-12-19T09:17:09.3421087Z ##[debug]=> true
+2026-12-19T09:17:09.3421558Z ##[debug]Result: true
+2026-12-19T09:17:09.3422247Z ##[debug]Starting: Build Debug APK
+2026-12-19T09:17:09.3772944Z ##[debug]Loading inputs
+2026-12-19T09:17:09.3774728Z ##[debug]Loading env
+2026-12-19T09:17:09.3779594Z ##[group]Run ./gradlew assembleDebug --no-daemon --stacktrace
+2026-12-19T09:17:09.3780070Z [36;1m./gradlew assembleDebug --no-daemon --stacktrace[0m
+2026-12-19T09:17:09.3803513Z shell: /usr/bin/bash -e {0}
+2026-12-19T09:17:09.3803843Z env:
+2026-12-19T09:17:09.3804214Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-19T09:17:09.3804762Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-19T09:17:09.3805190Z   ANDROID_HOME: /usr/local/lib/android/sdk
+2026-12-19T09:17:09.3805528Z   ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+2026-12-19T09:17:09.3805939Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+2026-12-19T09:17:09.3806282Z   GRADLE_USER_HOME: /home/runner/.gradle
+2026-12-19T09:17:09.3806854Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+2026-12-19T09:17:09.3807216Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+2026-12-19T09:17:09.3807706Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+2026-12-19T09:17:09.3808231Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+2026-12-19T09:17:09.3808614Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+2026-12-19T09:17:09.3808924Z ##[endgroup]
+2026-12-19T09:17:09.3856686Z ##[debug]/usr/bin/bash -e /home/runner/work/_temp/e306527d-0040-45cf-b048-532b2697f6a5.sh
+2026-12-19T09:17:10.2648530Z Initialized native services in: /home/runner/.gradle/native
+2026-12-19T09:17:10.2758267Z Initialized jansi services in: /home/runner/.gradle/native
+2026-12-19T09:17:10.6003724Z To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+2026-12-19T09:17:10.6023294Z Starting process 'Gradle build daemon'. Working directory: /home/runner/.gradle/daemon/9.3.1 Command: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED -Xmx4g -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant -cp /home/runner/.gradle/wrapper/dists/gradle-9.3.1-bin/23ovyewtku6u96viwx3xl3oks/gradle-9.3.1/lib/gradle-daemon-main-9.3.1.jar -javaagent:/home/runner/.gradle/wrapper/dists/gradle-9.3.1-bin/23ovyewtku6u96viwx3xl3oks/gradle-9.3.1/lib/agents/gradle-instrumentation-agent-9.3.1.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 9.3.1
+2026-12-19T09:17:10.8017750Z Successfully started process 'Gradle build daemon'
+2026-12-19T09:17:12.2005094Z An attempt to start the daemon took 1.585 secs.
+2026-12-19T09:17:12.3001625Z The client will now receive all logging from the daemon (pid: 2858). The daemon log file: /home/runner/.gradle/daemon/9.3.1/daemon-2858.out.log
+2026-12-19T09:17:12.3008922Z Daemon will be stopped at the end of the build 
+2026-12-19T09:17:12.7018223Z Using 4 worker leases.
+2026-12-19T09:17:12.7029853Z Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=true, configureOnDemand=false, configurationCache=true, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=true, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+2026-12-19T09:17:13.0001833Z Received JVM installation metadata from '/usr/lib/jvm/temurin-17-jdk-amd64': {JAVA_HOME=/usr/lib/jvm/temurin-17-jdk-amd64, JAVA_VERSION=17.0.21.1, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.21.1+2, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.21.1+2, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+2026-12-19T09:17:13.4001170Z Encryption key source: default Gradle keystore (pkcs12)
+2026-12-19T09:17:13.8000785Z Calculating task graph as no cached configuration is available for tasks: assembleDebug
+2026-12-19T09:17:13.8001785Z Watching the file system is configured to be enabled if available
+2026-12-19T09:17:13.8002663Z Now considering [/home/runner/work/NocturneRP-ai/NocturneRP-ai] as hierarchies to watch
+2026-12-19T09:17:13.8003166Z File system watching is active
+2026-12-19T09:17:15.4017659Z Starting Build
+2026-12-19T09:17:15.9001382Z Resolved plugin [id: 'org.gradle.toolchains.foojay-resolver-convention', version: '1.0.0']
+2026-12-19T09:17:16.3000366Z Settings evaluated using settings file '/home/runner/work/NocturneRP-ai/NocturneRP-ai/settings.gradle.kts'.
+2026-12-19T09:17:16.6001605Z Using local directory build cache for the root build (location = /home/runner/.gradle/caches/build-cache-1, remove unused entries = after 7 days).
+2026-12-19T09:17:16.9021169Z Projects loaded. Root project using build file '/home/runner/work/NocturneRP-ai/NocturneRP-ai/build.gradle.kts'.
+2026-12-19T09:17:16.9022821Z Included projects: [root project 'Nocturne RP', project ':app']
+2026-12-19T09:17:18.3000131Z 
+2026-12-19T09:17:18.3014937Z > Configure project :
+2026-12-19T09:17:18.3016147Z Evaluating root project 'Nocturne RP' using build file '/home/runner/work/NocturneRP-ai/NocturneRP-ai/build.gradle.kts'.
+2026-12-19T09:17:18.3017792Z Resolved plugin [id: 'com.android.application', version: '9.1.1', apply: false]
+2026-12-19T09:17:18.3018887Z Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose', version: '2.4.21', apply: false]
+2026-12-19T09:17:18.3020006Z Resolved plugin [id: 'com.google.devtools.ksp', version: '2.3.14', apply: false]
+2026-12-19T09:17:18.3021266Z Resolved plugin [id: 'com.google.android.libraries.mapsplatform.secrets-gradle-plugin', version: '2.0.1', apply: false]
+2026-12-19T09:17:18.3022578Z Resolved plugin [id: 'com.google.gms.google-services', version: '4.5.0', apply: false]
+2026-12-19T09:17:20.2019518Z 
+2026-12-19T09:17:20.2038742Z > Configure project :app
+2026-12-19T09:17:20.2047716Z Evaluating project ':app' using build file '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build.gradle.kts'.
+2026-12-19T09:17:20.2078586Z Resolved plugin [id: 'com.android.application', version: '9.1.1']
+2026-12-19T09:17:20.2107896Z Resolved plugin [id: 'org.jetbrains.kotlin.plugin.compose', version: '2.4.21']
+2026-12-19T09:17:20.2137319Z Resolved plugin [id: 'com.google.devtools.ksp', version: '2.3.14']
+2026-12-19T09:17:20.2147618Z Resolved plugin [id: 'com.google.android.libraries.mapsplatform.secrets-gradle-plugin', version: '2.0.1']
+2026-12-19T09:17:20.2167369Z Resolved plugin [id: 'com.google.gms.google-services', version: '4.5.0']
+2026-12-19T09:17:20.2168102Z Using default execution profile
+2026-12-19T09:17:20.6001256Z Detected Android Gradle Plugin compose compiler configuration
+2026-12-19T09:17:20.7001212Z Detected Android Gradle Plugin compose compiler configuration
+2026-12-19T09:17:20.8008042Z Detected Android Gradle Plugin compose compiler configuration
+2026-12-19T09:17:20.8017344Z Detected Android Gradle Plugin compose compiler configuration
+2026-12-19T09:17:21.0000639Z All projects evaluated.
+2026-12-19T09:17:21.1006296Z Task name matched 'assembleDebug'
+2026-12-19T09:17:21.1008240Z Selected primary task 'assembleDebug' from project :
+2026-12-19T09:17:21.4003538Z Adding -Xuse-inline-scopes-numbers Kotlin compiler flag for task :app:compileDebugKotlin
+2026-12-19T09:17:22.1038626Z Tasks to be executed: [task ':app:preBuild', task ':app:preDebugBuild', task ':app:mergeDebugNativeDebugMetadata', task ':app:generateDebugBuildConfig', task ':app:generateDebugResources', task ':app:processDebugGoogleServices', task ':app:packageDebugResources', task ':app:processDebugNavigationResources', task ':app:parseDebugLocalResources', task ':app:generateDebugRFile', task ':app:kspDebugKotlin', task ':app:compileDebugKotlin', task ':app:javaPreCompileDebug', task ':app:compileDebugJavaWithJavac', task ':app:generateDebugAssets', task ':app:mergeDebugAssets', task ':app:compressDebugAssets', task ':app:processDebugJavaRes', task ':app:mergeDebugJavaResource', task ':app:checkDebugDuplicateClasses', task ':app:desugarDebugFileDependencies', task ':app:mergeExtDexDebug', task ':app:mergeLibDexDebug', task ':app:checkDebugAarMetadata', task ':app:mapDebugSourceSetPaths', task ':app:compileDebugNavigationResources', task ':app:mergeDebugResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:dexBuilderDebug', task ':app:mergeProjectDexDebug', task ':app:mergeDebugJniLibFolders', task ':app:mergeDebugNativeLibs', task ':app:stripDebugDebugSymbols', task ':app:validateSigningDebug', task ':app:writeDebugAppMetadata', task ':app:writeDebugSigningConfigVersions', task ':app:packageDebug', task ':app:createDebugApkListingFileRedirect', task ':app:assembleDebug']
+2026-12-19T09:17:22.1048525Z Tasks that were excluded: []
+2026-12-19T09:17:22.5008148Z Registered task dependencies: app:debugCompileClasspath
+2026-12-19T09:17:22.5053955Z Skipping misunderstood TO dep string: androidx.compose.ui:ui-test-manifest
+2026-12-19T09:17:22.5074203Z Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+2026-12-19T09:17:22.5095947Z Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+2026-12-19T09:17:22.5097491Z Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+2026-12-19T09:17:22.5098538Z Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+2026-12-19T09:17:22.5099539Z Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+2026-12-19T09:17:22.5120566Z Skipping misunderstood TO dep string: androidx.compose.ui:ui-tooling
+2026-12-19T09:17:22.6011970Z Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+2026-12-19T09:17:22.6027854Z Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+2026-12-19T09:17:22.6050786Z Skipping misunderstood TO dep string: androidx.compose.material:material-icons-core
+2026-12-19T09:17:22.6068228Z Skipping misunderstood TO dep string: androidx.compose.material:material-icons-extended
+2026-12-19T09:17:22.6069563Z Skipping misunderstood TO dep string: androidx.compose.material3:material3
+2026-12-19T09:17:22.6070446Z Skipping misunderstood TO dep string: androidx.compose.ui:ui
+2026-12-19T09:17:22.6071284Z Skipping misunderstood TO dep string: androidx.compose.ui:ui-graphics
+2026-12-19T09:17:22.6072122Z Skipping misunderstood TO dep string: androidx.compose.ui:ui-tooling-preview
+2026-12-19T09:17:22.6072958Z Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+2026-12-19T09:17:22.6074091Z Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+2026-12-19T09:17:22.6074983Z Skipping misunderstood TO dep string: org.jetbrains.kotlin:kotlin-stdlib
+2026-12-19T09:17:22.6075988Z Skipping misunderstood TO dep string: com.google.firebase:firebase-ai
+2026-12-19T09:17:22.6077090Z Skipping misunderstood TO dep string: com.google.firebase:firebase-firestore
+2026-12-19T09:17:22.6077913Z Skipping misunderstood TO dep string: com.google.firebase:firebase-auth
+2026-12-19T09:17:22.6078966Z Skipping misunderstood TO dep string: com.google.firebase:firebase-appcheck-recaptcha
+2026-12-19T09:17:22.6079973Z Skipping misunderstood TO dep string: com.google.firebase:firebase-appcheck-debug
+2026-12-19T09:17:22.6080771Z Starting dependency analysis
+2026-12-19T09:17:22.6081558Z Registered task dependencies: app:kotlinCompilerPluginClasspath
+2026-12-19T09:17:22.6082394Z Starting dependency analysis
+2026-12-19T09:17:22.6083084Z Registered task dependencies: app:kotlinCompilerPluginClasspathDebug
+2026-12-19T09:17:22.6083843Z Starting dependency analysis
+2026-12-19T09:17:23.0002841Z Using local directory build cache for the root build (location = /home/runner/.gradle/caches/build-cache-1, remove unused entries = after 7 days).
+2026-12-19T09:17:23.3007746Z Ignoring listeners of task graph ready event, as this build (:) has already executed work.
+2026-12-19T09:17:23.3017796Z Resolve mutations for :app:preBuild (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:23.3038081Z Resolve mutations for :app:generateDebugAssets (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:23.3039433Z Resolve mutations for :app:processDebugGoogleServices (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:23.3040285Z :app:preBuild (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:23.3040836Z :app:generateDebugAssets (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:23.3041728Z :app:processDebugGoogleServices (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:23.3042278Z 
+2026-12-19T09:17:23.3042530Z > Task :app:generateDebugAssets UP-TO-DATE
+2026-12-19T09:17:23.3043227Z Skipping task ':app:generateDebugAssets' as it has no actions.
+2026-12-19T09:17:23.3043673Z 
+2026-12-19T09:17:23.3043874Z > Task :app:preBuild UP-TO-DATE
+2026-12-19T09:17:23.3044462Z Skipping task ':app:preBuild' as it has no actions.
+2026-12-19T09:17:23.3045277Z Resolve mutations for :app:preDebugBuild (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:23.3046048Z :app:preDebugBuild (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:23.3046645Z 
+2026-12-19T09:17:23.3046839Z > Task :app:preDebugBuild UP-TO-DATE
+2026-12-19T09:17:23.3047414Z Skipping task ':app:preDebugBuild' as it has no actions.
+2026-12-19T09:17:23.3048247Z Resolve mutations for :app:mergeDebugNativeDebugMetadata (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:23.4057661Z :app:mergeDebugNativeDebugMetadata (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:23.4087620Z Resolve mutations for :app:generateDebugBuildConfig (Thread[included builds,5,main]) started.
+2026-12-19T09:17:23.4117574Z Resolve mutations for :app:generateDebugResources (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:23.4177395Z :app:generateDebugBuildConfig (Thread[included builds,5,main]) started.
+2026-12-19T09:17:23.4207368Z :app:generateDebugResources (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:23.4208002Z 
+2026-12-19T09:17:23.4208308Z > Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+2026-12-19T09:17:23.4209280Z Skipping task ':app:mergeDebugNativeDebugMetadata' as it has no source files and no previous output files.
+2026-12-19T09:17:23.4210565Z Resolve mutations for :app:processDebugNavigationResources (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:23.4211738Z :app:processDebugNavigationResources (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:23.4212363Z 
+2026-12-19T09:17:23.4212807Z > Task :app:generateDebugBuildConfig FROM-CACHE
+2026-12-19T09:17:23.4213697Z Build cache key for task ':app:generateDebugBuildConfig' is cf15d7db570a559397895d4996920e0f
+2026-12-19T09:17:23.4214818Z Task ':app:generateDebugBuildConfig' is not up-to-date because:
+2026-12-19T09:17:23.4215501Z   No history is available.
+2026-12-19T09:17:23.4216536Z Loaded cache entry for task ':app:generateDebugBuildConfig' with cache key cf15d7db570a559397895d4996920e0f
+2026-12-19T09:17:23.4217819Z Resolve mutations for :app:javaPreCompileDebug (Thread[included builds,5,main]) started.
+2026-12-19T09:17:23.4218972Z :app:javaPreCompileDebug (Thread[included builds,5,main]) started.
+2026-12-19T09:17:23.4219490Z 
+2026-12-19T09:17:23.4219733Z > Task :app:generateDebugResources FROM-CACHE
+2026-12-19T09:17:23.4220645Z Build cache key for task ':app:generateDebugResources' is beaf9feff9385eaff56a7d5b0896d39b
+2026-12-19T09:17:23.4221607Z Task ':app:generateDebugResources' is not up-to-date because:
+2026-12-19T09:17:23.4222248Z   No history is available.
+2026-12-19T09:17:23.4223074Z Loaded cache entry for task ':app:generateDebugResources' with cache key beaf9feff9385eaff56a7d5b0896d39b
+2026-12-19T09:17:23.4223760Z 
+2026-12-19T09:17:23.4224004Z > Task :app:processDebugGoogleServices FROM-CACHE
+2026-12-19T09:17:23.4224842Z Build cache key for task ':app:processDebugGoogleServices' is 55752c276db8a6c09e642a714af4e461
+2026-12-19T09:17:23.4225773Z Task ':app:processDebugGoogleServices' is not up-to-date because:
+2026-12-19T09:17:23.4226505Z   No history is available.
+2026-12-19T09:17:23.4227222Z Loaded cache entry for task ':app:processDebugGoogleServices' with cache key 55752c276db8a6c09e642a714af4e461
+2026-12-19T09:17:23.4228215Z Resolve mutations for :app:mergeDebugAssets (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:23.4229201Z Resolve mutations for :app:packageDebugResources (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:23.4230103Z :app:packageDebugResources (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:23.4230956Z :app:mergeDebugAssets (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:23.5037112Z 
+2026-12-19T09:17:23.5057629Z > Task :app:javaPreCompileDebug FROM-CACHE
+2026-12-19T09:17:23.5067412Z Build cache key for task ':app:javaPreCompileDebug' is 892d5c465666b44170716f54a0a9b2ab
+2026-12-19T09:17:23.5077596Z Task ':app:javaPreCompileDebug' is not up-to-date because:
+2026-12-19T09:17:23.5080121Z   No history is available.
+2026-12-19T09:17:23.5137544Z Loaded cache entry for task ':app:javaPreCompileDebug' with cache key 892d5c465666b44170716f54a0a9b2ab
+2026-12-19T09:17:23.5138961Z Resolve mutations for :app:checkDebugDuplicateClasses (Thread[included builds,5,main]) started.
+2026-12-19T09:17:23.5167406Z :app:checkDebugDuplicateClasses (Thread[included builds,5,main]) started.
+2026-12-19T09:17:23.5169514Z 
+2026-12-19T09:17:23.5197293Z > Task :app:packageDebugResources FROM-CACHE
+2026-12-19T09:17:23.5217539Z Build cache key for task ':app:packageDebugResources' is 639f63ad376b328e190214379ba60b48
+2026-12-19T09:17:23.5223150Z Task ':app:packageDebugResources' is not up-to-date because:
+2026-12-19T09:17:23.5223883Z   No history is available.
+2026-12-19T09:17:23.5226573Z Loaded cache entry for task ':app:packageDebugResources' with cache key 639f63ad376b328e190214379ba60b48
+2026-12-19T09:17:23.5227829Z Resolve mutations for :app:desugarDebugFileDependencies (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:23.5228913Z :app:desugarDebugFileDependencies (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:23.5229470Z 
+2026-12-19T09:17:23.5229808Z > Task :app:desugarDebugFileDependencies FROM-CACHE
+2026-12-19T09:17:23.5230792Z Build cache key for task ':app:desugarDebugFileDependencies' is ec1aff2b19de7a98cb730caf1e2b7cb8
+2026-12-19T09:17:23.5233698Z Task ':app:desugarDebugFileDependencies' is not up-to-date because:
+2026-12-19T09:17:23.5234399Z   No history is available.
+2026-12-19T09:17:23.5237152Z Loaded cache entry for task ':app:desugarDebugFileDependencies' with cache key ec1aff2b19de7a98cb730caf1e2b7cb8
+2026-12-19T09:17:23.5238856Z Resolve mutations for :app:checkDebugAarMetadata (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:23.5240056Z :app:checkDebugAarMetadata (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:24.5017004Z 
+2026-12-19T09:17:24.5034459Z > Task :app:processDebugNavigationResources FROM-CACHE
+2026-12-19T09:17:24.5035818Z Build cache key for task ':app:processDebugNavigationResources' is 508a9876c6f81367e934275f6f6c6baf
+2026-12-19T09:17:24.5040457Z Task ':app:processDebugNavigationResources' is not up-to-date because:
+2026-12-19T09:17:24.5041337Z   No history is available.
+2026-12-19T09:17:24.5042327Z Loaded cache entry for task ':app:processDebugNavigationResources' with cache key 508a9876c6f81367e934275f6f6c6baf
+2026-12-19T09:17:24.5043790Z Resolve mutations for :app:parseDebugLocalResources (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:24.5044920Z :app:parseDebugLocalResources (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:24.6023051Z 
+2026-12-19T09:17:24.6047708Z > Task :app:checkDebugAarMetadata
+2026-12-19T09:17:24.6059280Z Caching disabled for task ':app:checkDebugAarMetadata' because:
+2026-12-19T09:17:24.6060284Z   Caching has been disabled for the task
+2026-12-19T09:17:24.6061030Z Task ':app:checkDebugAarMetadata' is not up-to-date because:
+2026-12-19T09:17:24.6061747Z   No history is available.
+2026-12-19T09:17:24.6062631Z Resolve mutations for :app:mapDebugSourceSetPaths (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:24.6063697Z :app:mapDebugSourceSetPaths (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:24.6064326Z 
+2026-12-19T09:17:24.6064655Z > Task :app:mapDebugSourceSetPaths
+2026-12-19T09:17:24.6065376Z Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+2026-12-19T09:17:24.6066109Z   Caching has been disabled for the task
+2026-12-19T09:17:24.6067020Z Task ':app:mapDebugSourceSetPaths' is not up-to-date because:
+2026-12-19T09:17:24.6073413Z   No history is available.
+2026-12-19T09:17:24.6074596Z Resolve mutations for :app:compileDebugNavigationResources (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:24.6075850Z :app:compileDebugNavigationResources (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:24.6076685Z 
+2026-12-19T09:17:24.6077034Z > Task :app:mergeDebugAssets
+2026-12-19T09:17:24.6077743Z Caching disabled for task ':app:mergeDebugAssets' because:
+2026-12-19T09:17:24.6078460Z   Simple merging task
+2026-12-19T09:17:24.6079111Z Task ':app:mergeDebugAssets' is not up-to-date because:
+2026-12-19T09:17:24.6079829Z   No history is available.
+2026-12-19T09:17:24.6080566Z The input changes require a full rebuild for incremental task ':app:mergeDebugAssets'.
+2026-12-19T09:17:24.6081851Z Resolve mutations for :app:compressDebugAssets (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:24.6082841Z :app:compressDebugAssets (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:24.6083422Z 
+2026-12-19T09:17:24.6083808Z > Task :app:compileDebugNavigationResources FROM-CACHE
+2026-12-19T09:17:24.6095466Z Build cache key for task ':app:compileDebugNavigationResources' is cbbfe6a40cca7cb5eeb37027417bff28
+2026-12-19T09:17:24.6109235Z Task ':app:compileDebugNavigationResources' is not up-to-date because:
+2026-12-19T09:17:24.6110243Z   No history is available.
+2026-12-19T09:17:24.6111244Z Loaded cache entry for task ':app:compileDebugNavigationResources' with cache key cbbfe6a40cca7cb5eeb37027417bff28
+2026-12-19T09:17:24.6112462Z Resolve mutations for :app:mergeDebugResources (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:24.6113421Z :app:mergeDebugResources (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:24.7012779Z 
+2026-12-19T09:17:24.7019528Z > Task :app:compressDebugAssets FROM-CACHE
+2026-12-19T09:17:24.7025634Z Build cache key for task ':app:compressDebugAssets' is 7118e57572436a96c98b451df391f380
+2026-12-19T09:17:24.7026956Z Task ':app:compressDebugAssets' is not up-to-date because:
+2026-12-19T09:17:24.7027967Z   No history is available.
+2026-12-19T09:17:24.7028880Z Loaded cache entry for task ':app:compressDebugAssets' with cache key 7118e57572436a96c98b451df391f380
+2026-12-19T09:17:24.7030437Z Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:24.7031903Z :app:createDebugCompatibleScreenManifests (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:24.7032942Z 
+2026-12-19T09:17:24.7033367Z > Task :app:createDebugCompatibleScreenManifests
+2026-12-19T09:17:24.7034328Z Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+2026-12-19T09:17:24.7035164Z   Caching has been disabled for the task
+2026-12-19T09:17:24.7036045Z Task ':app:createDebugCompatibleScreenManifests' is not up-to-date because:
+2026-12-19T09:17:24.7037137Z   No history is available.
+2026-12-19T09:17:24.7038053Z Resolve mutations for :app:extractDeepLinksDebug (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:24.7040513Z :app:extractDeepLinksDebug (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:24.7045273Z 
+2026-12-19T09:17:24.7046712Z > Task :app:checkDebugDuplicateClasses
+2026-12-19T09:17:24.7056073Z Caching disabled for task ':app:checkDebugDuplicateClasses' because:
+2026-12-19T09:17:24.7057820Z   Caching has been disabled for the task
+2026-12-19T09:17:24.7059465Z Task ':app:checkDebugDuplicateClasses' is not up-to-date because:
+2026-12-19T09:17:24.7060706Z   No history is available.
+2026-12-19T09:17:24.7062573Z Resolve mutations for :app:mergeExtDexDebug (Thread[included builds,5,main]) started.
+2026-12-19T09:17:24.7064956Z :app:mergeExtDexDebug (Thread[included builds,5,main]) started.
+2026-12-19T09:17:24.7065586Z 
+2026-12-19T09:17:24.7065966Z > Task :app:extractDeepLinksDebug FROM-CACHE
+2026-12-19T09:17:24.7067111Z Build cache key for task ':app:extractDeepLinksDebug' is 3e3ea348d8c959c7ed2dfdba6277a985
+2026-12-19T09:17:24.7068902Z Task ':app:extractDeepLinksDebug' is not up-to-date because:
+2026-12-19T09:17:24.7069693Z   No history is available.
+2026-12-19T09:17:24.7075421Z Loaded cache entry for task ':app:extractDeepLinksDebug' with cache key 3e3ea348d8c959c7ed2dfdba6277a985
+2026-12-19T09:17:24.7077516Z Resolve mutations for :app:mergeLibDexDebug (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:24.7078580Z :app:mergeLibDexDebug (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:24.7079207Z 
+2026-12-19T09:17:24.7079619Z > Task :app:parseDebugLocalResources FROM-CACHE
+2026-12-19T09:17:24.7080561Z Build cache key for task ':app:parseDebugLocalResources' is ca67030de80f4970564091d31aed101c
+2026-12-19T09:17:24.7081617Z Task ':app:parseDebugLocalResources' is not up-to-date because:
+2026-12-19T09:17:24.7082611Z   No history is available.
+2026-12-19T09:17:24.7084250Z Loaded cache entry for task ':app:parseDebugLocalResources' with cache key ca67030de80f4970564091d31aed101c
+2026-12-19T09:17:24.7085549Z Resolve mutations for :app:generateDebugRFile (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:24.7086893Z :app:generateDebugRFile (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:24.7087600Z 
+2026-12-19T09:17:24.7087955Z > Task :app:generateDebugRFile FROM-CACHE
+2026-12-19T09:17:24.7088833Z Build cache key for task ':app:generateDebugRFile' is 10a1adf0f2a929fd6f12202bf2c13c25
+2026-12-19T09:17:24.7089838Z Task ':app:generateDebugRFile' is not up-to-date because:
+2026-12-19T09:17:24.7090572Z   No history is available.
+2026-12-19T09:17:24.7091430Z Loaded cache entry for task ':app:generateDebugRFile' with cache key 10a1adf0f2a929fd6f12202bf2c13c25
+2026-12-19T09:17:24.7092628Z Resolve mutations for :app:kspDebugKotlin (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:24.7093695Z :app:kspDebugKotlin (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:24.7094305Z 
+2026-12-19T09:17:24.7094632Z > Task :app:mergeLibDexDebug FROM-CACHE
+2026-12-19T09:17:24.7095630Z Build cache key for task ':app:mergeLibDexDebug' is f4995bf505a558880da2b27f5bd1bcc0
+2026-12-19T09:17:24.7096706Z Task ':app:mergeLibDexDebug' is not up-to-date because:
+2026-12-19T09:17:24.7097547Z   No history is available.
+2026-12-19T09:17:24.7098386Z Loaded cache entry for task ':app:mergeLibDexDebug' with cache key f4995bf505a558880da2b27f5bd1bcc0
+2026-12-19T09:17:24.7099580Z Resolve mutations for :app:processDebugMainManifest (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:24.7100912Z :app:processDebugMainManifest (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.4013987Z 
+2026-12-19T09:17:25.4035513Z > Task :app:kspDebugKotlin FROM-CACHE
+2026-12-19T09:17:25.4075823Z Build cache key for task ':app:kspDebugKotlin' is 30915102ff075ad59956b8c189f768f7
+2026-12-19T09:17:25.4077148Z Task ':app:kspDebugKotlin' is not up-to-date because:
+2026-12-19T09:17:25.4077763Z   No history is available.
+2026-12-19T09:17:25.4078523Z Loaded cache entry for task ':app:kspDebugKotlin' with cache key 30915102ff075ad59956b8c189f768f7
+2026-12-19T09:17:25.4079811Z Resolve mutations for :app:compileDebugKotlin (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:25.4117638Z :app:compileDebugKotlin (Thread[Execution worker Thread 3,5,main]) started.
+2026-12-19T09:17:25.6004952Z 
+2026-12-19T09:17:25.6027606Z > Task :app:processDebugMainManifest FROM-CACHE
+2026-12-19T09:17:25.6084525Z Build cache key for task ':app:processDebugMainManifest' is 4cf3e466e68ae3c35b40798709bed609
+2026-12-19T09:17:25.6130619Z Task ':app:processDebugMainManifest' is not up-to-date because:
+2026-12-19T09:17:25.6157394Z   No history is available.
+2026-12-19T09:17:25.6202761Z Loaded cache entry for task ':app:processDebugMainManifest' with cache key 4cf3e466e68ae3c35b40798709bed609
+2026-12-19T09:17:25.6269915Z Resolve mutations for :app:processDebugManifest (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.6317784Z :app:processDebugManifest (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.6346895Z 
+2026-12-19T09:17:25.6410019Z > Task :app:processDebugManifest FROM-CACHE
+2026-12-19T09:17:25.6459386Z Build cache key for task ':app:processDebugManifest' is 1d1e51754469bcad6463289ae993df9c
+2026-12-19T09:17:25.6507698Z Task ':app:processDebugManifest' is not up-to-date because:
+2026-12-19T09:17:25.6546967Z   No history is available.
+2026-12-19T09:17:25.6572082Z Loaded cache entry for task ':app:processDebugManifest' with cache key 1d1e51754469bcad6463289ae993df9c
+2026-12-19T09:17:25.6634881Z Resolve mutations for :app:processDebugManifestForPackage (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.6637843Z :app:processDebugManifestForPackage (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.6657026Z 
+2026-12-19T09:17:25.6657740Z > Task :app:processDebugManifestForPackage FROM-CACHE
+2026-12-19T09:17:25.6658696Z Build cache key for task ':app:processDebugManifestForPackage' is ce4238f13dfab3f598e8e89aa9002124
+2026-12-19T09:17:25.6659685Z Task ':app:processDebugManifestForPackage' is not up-to-date because:
+2026-12-19T09:17:25.6660341Z   No history is available.
+2026-12-19T09:17:25.6661183Z Loaded cache entry for task ':app:processDebugManifestForPackage' with cache key ce4238f13dfab3f598e8e89aa9002124
+2026-12-19T09:17:25.6662483Z Resolve mutations for :app:mergeDebugJniLibFolders (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.6663591Z :app:mergeDebugJniLibFolders (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.6664205Z 
+2026-12-19T09:17:25.6664411Z > Task :app:mergeDebugJniLibFolders
+2026-12-19T09:17:25.6665079Z Caching disabled for task ':app:mergeDebugJniLibFolders' because:
+2026-12-19T09:17:25.6665731Z   Simple merging task
+2026-12-19T09:17:25.6666288Z Task ':app:mergeDebugJniLibFolders' is not up-to-date because:
+2026-12-19T09:17:25.6667066Z   No history is available.
+2026-12-19T09:17:25.6667772Z The input changes require a full rebuild for incremental task ':app:mergeDebugJniLibFolders'.
+2026-12-19T09:17:25.6668998Z Resolve mutations for :app:mergeDebugNativeLibs (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.6670079Z :app:mergeDebugNativeLibs (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.8037087Z 
+2026-12-19T09:17:25.8069227Z > Task :app:mergeDebugNativeLibs
+2026-12-19T09:17:25.8095823Z Caching disabled for task ':app:mergeDebugNativeLibs' because:
+2026-12-19T09:17:25.8167361Z   Caching has been disabled for the task
+2026-12-19T09:17:25.8207699Z Task ':app:mergeDebugNativeLibs' is not up-to-date because:
+2026-12-19T09:17:25.8227287Z   No history is available.
+2026-12-19T09:17:25.8228125Z Resolve mutations for :app:stripDebugDebugSymbols (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.8229110Z :app:stripDebugDebugSymbols (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.9046981Z 
+2026-12-19T09:17:25.9097417Z > Task :app:mergeDebugResources FROM-CACHE
+2026-12-19T09:17:25.9107811Z Build cache key for task ':app:mergeDebugResources' is ba1ff545c6fc560ddfcd24333bc8142a
+2026-12-19T09:17:25.9187483Z Task ':app:mergeDebugResources' is not up-to-date because:
+2026-12-19T09:17:25.9227229Z   No history is available.
+2026-12-19T09:17:25.9228183Z Loaded cache entry for task ':app:mergeDebugResources' with cache key ba1ff545c6fc560ddfcd24333bc8142a
+2026-12-19T09:17:25.9229281Z Resolve mutations for :app:processDebugResources (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:25.9230187Z :app:processDebugResources (Thread[Execution worker,5,main]) started.
+2026-12-19T09:17:25.9230643Z 
+2026-12-19T09:17:25.9230827Z > Task :app:stripDebugDebugSymbols
+2026-12-19T09:17:25.9231402Z Caching disabled for task ':app:stripDebugDebugSymbols' because:
+2026-12-19T09:17:25.9232046Z   Caching has been disabled for the task
+2026-12-19T09:17:25.9232640Z Task ':app:stripDebugDebugSymbols' is not up-to-date because:
+2026-12-19T09:17:25.9233215Z   No history is available.
+2026-12-19T09:17:25.9233959Z The input changes require a full rebuild for incremental task ':app:stripDebugDebugSymbols'.
+2026-12-19T09:17:25.9234806Z C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+2026-12-19T09:17:25.9235502Z C/C++: android.ndkPath from module build.gradle is not set
+2026-12-19T09:17:25.9236091Z C/C++: ndk.dir in local.properties is not set
+2026-12-19T09:17:25.9237024Z C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+2026-12-19T09:17:25.9237777Z C/C++: sdkFolder is /usr/local/lib/android/sdk
+2026-12-19T09:17:25.9238450Z C/C++: Folder /usr/local/lib/android/sdk/ndk/28.2.13676358 does not exist. Ignoring.
+2026-12-19T09:17:25.9239259Z C/C++: Folder /usr/local/lib/android/sdk/ndk-bundle does not exist. Ignoring.
+2026-12-19T09:17:25.9241112Z Unable to strip library '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/arm64-v8a/libandroidx.graphics.path.so' due to missing strip tool for ABI 'arm64-v8a'. Packaging it as is.
+2026-12-19T09:17:25.9242835Z C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+2026-12-19T09:17:25.9243682Z C/C++: android.ndkPath from module build.gradle is not set
+2026-12-19T09:17:25.9244354Z C/C++: ndk.dir in local.properties is not set
+2026-12-19T09:17:25.9245208Z C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+2026-12-19T09:17:25.9246089Z C/C++: sdkFolder is /usr/local/lib/android/sdk
+2026-12-19T09:17:25.9246975Z C/C++: Folder /usr/local/lib/android/sdk/ndk/28.2.13676358 does not exist. Ignoring.
+2026-12-19T09:17:25.9247805Z C/C++: Folder /usr/local/lib/android/sdk/ndk-bundle does not exist. Ignoring.
+2026-12-19T09:17:25.9249564Z Unable to strip library '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/x86/libandroidx.graphics.path.so' due to missing strip tool for ABI 'x86'. Packaging it as is.
+2026-12-19T09:17:25.9251280Z C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+2026-12-19T09:17:25.9282102Z C/C++: android.ndkPath from module build.gradle is not set
+2026-12-19T09:17:25.9282919Z C/C++: ndk.dir in local.properties is not set
+2026-12-19T09:17:25.9283753Z C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+2026-12-19T09:17:25.9284575Z C/C++: sdkFolder is /usr/local/lib/android/sdk
+2026-12-19T09:17:25.9285311Z C/C++: Folder /usr/local/lib/android/sdk/ndk/28.2.13676358 does not exist. Ignoring.
+2026-12-19T09:17:25.9286338Z C/C++: Folder /usr/local/lib/android/sdk/ndk-bundle does not exist. Ignoring.
+2026-12-19T09:17:25.9288190Z Unable to strip library '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/x86/libdatastore_shared_counter.so' due to missing strip tool for ABI 'x86'. Packaging it as is.
+2026-12-19T09:17:25.9289853Z C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+2026-12-19T09:17:25.9290524Z C/C++: android.ndkPath from module build.gradle is not set
+2026-12-19T09:17:25.9291129Z C/C++: ndk.dir in local.properties is not set
+2026-12-19T09:17:25.9291875Z C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+2026-12-19T09:17:25.9292636Z C/C++: sdkFolder is /usr/local/lib/android/sdk
+2026-12-19T09:17:25.9293319Z C/C++: Folder /usr/local/lib/android/sdk/ndk/28.2.13676358 does not exist. Ignoring.
+2026-12-19T09:17:25.9294168Z C/C++: Folder /usr/local/lib/android/sdk/ndk-bundle does not exist. Ignoring.
+2026-12-19T09:17:25.9295866Z Unable to strip library '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/x86_64/libandroidx.graphics.path.so' due to missing strip tool for ABI 'x86_64'. Packaging it as is.
+2026-12-19T09:17:25.9297583Z C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+2026-12-19T09:17:25.9298223Z C/C++: android.ndkPath from module build.gradle is not set
+2026-12-19T09:17:25.9298787Z C/C++: ndk.dir in local.properties is not set
+2026-12-19T09:17:25.9299478Z C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+2026-12-19T09:17:25.9300212Z C/C++: sdkFolder is /usr/local/lib/android/sdk
+2026-12-19T09:17:25.9300887Z C/C++: Folder /usr/local/lib/android/sdk/ndk/28.2.13676358 does not exist. Ignoring.
+2026-12-19T09:17:25.9301759Z C/C++: Folder /usr/local/lib/android/sdk/ndk-bundle does not exist. Ignoring.
+2026-12-19T09:17:25.9303577Z Unable to strip library '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/x86_64/libdatastore_shared_counter.so' due to missing strip tool for ABI 'x86_64'. Packaging it as is.
+2026-12-19T09:17:25.9305151Z C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+2026-12-19T09:17:25.9305924Z C/C++: android.ndkPath from module build.gradle is not set
+2026-12-19T09:17:25.9333128Z C/C++: ndk.dir in local.properties is not set
+2026-12-19T09:17:25.9334013Z C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+2026-12-19T09:17:25.9334814Z C/C++: sdkFolder is /usr/local/lib/android/sdk
+2026-12-19T09:17:25.9335524Z C/C++: Folder /usr/local/lib/android/sdk/ndk/28.2.13676358 does not exist. Ignoring.
+2026-12-19T09:17:25.9336087Z C/C++: Folder /usr/local/lib/android/sdk/ndk-bundle does not exist. Ignoring.
+2026-12-19T09:17:25.9337776Z Unable to strip library '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/armeabi-v7a/libdatastore_shared_counter.so' due to missing strip tool for ABI 'armeabi-v7a'. Packaging it as is.
+2026-12-19T09:17:25.9338909Z C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+2026-12-19T09:17:25.9339371Z C/C++: android.ndkPath from module build.gradle is not set
+2026-12-19T09:17:25.9339761Z C/C++: ndk.dir in local.properties is not set
+2026-12-19T09:17:25.9340409Z C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+2026-12-19T09:17:25.9340911Z C/C++: sdkFolder is /usr/local/lib/android/sdk
+2026-12-19T09:17:25.9341440Z C/C++: Folder /usr/local/lib/android/sdk/ndk/28.2.13676358 does not exist. Ignoring.
+2026-12-19T09:17:25.9341968Z C/C++: Folder /usr/local/lib/android/sdk/ndk-bundle does not exist. Ignoring.
+2026-12-19T09:17:25.9343044Z Unable to strip library '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/arm64-v8a/libdatastore_shared_counter.so' due to missing strip tool for ABI 'arm64-v8a'. Packaging it as is.
+2026-12-19T09:17:25.9344218Z C/C++: android.ndkVersion from module build.gradle is [28.2.13676358]
+2026-12-19T09:17:25.9344663Z C/C++: android.ndkPath from module build.gradle is not set
+2026-12-19T09:17:25.9345047Z C/C++: ndk.dir in local.properties is not set
+2026-12-19T09:17:25.9345523Z C/C++: Not considering ANDROID_NDK_HOME because support was removed after deprecation period.
+2026-12-19T09:17:25.9346020Z C/C++: sdkFolder is /usr/local/lib/android/sdk
+2026-12-19T09:17:25.9346643Z C/C++: Folder /usr/local/lib/android/sdk/ndk/28.2.13676358 does not exist. Ignoring.
+2026-12-19T09:17:25.9347400Z C/C++: Folder /usr/local/lib/android/sdk/ndk-bundle does not exist. Ignoring.
+2026-12-19T09:17:25.9348923Z Unable to strip library '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/intermediates/merged_native_libs/debug/mergeDebugNativeLibs/out/lib/armeabi-v7a/libandroidx.graphics.path.so' due to missing strip tool for ABI 'armeabi-v7a'. Packaging it as is.
+2026-12-19T09:17:25.9350886Z Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libdatastore_shared_counter.so. Run with --info option to learn more.
+2026-12-19T09:17:25.9352152Z Resolve mutations for :app:validateSigningDebug (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.9353059Z :app:validateSigningDebug (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.9353544Z 
+2026-12-19T09:17:25.9353735Z > Task :app:validateSigningDebug
+2026-12-19T09:17:25.9354286Z Caching disabled for task ':app:validateSigningDebug' because:
+2026-12-19T09:17:25.9354839Z   Caching has been disabled for the task
+2026-12-19T09:17:25.9355363Z Task ':app:validateSigningDebug' is not up-to-date because:
+2026-12-19T09:17:25.9355828Z   No history is available.
+2026-12-19T09:17:25.9356297Z Resolve mutations for :app:writeDebugAppMetadata (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.9381274Z :app:writeDebugAppMetadata (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.9381831Z 
+2026-12-19T09:17:25.9382035Z > Task :app:writeDebugAppMetadata
+2026-12-19T09:17:25.9382678Z Caching disabled for task ':app:writeDebugAppMetadata' because:
+2026-12-19T09:17:25.9383325Z   Caching has been disabled for the task
+2026-12-19T09:17:25.9383940Z Task ':app:writeDebugAppMetadata' is not up-to-date because:
+2026-12-19T09:17:25.9384543Z   No history is available.
+2026-12-19T09:17:25.9385370Z Resolve mutations for :app:writeDebugSigningConfigVersions (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:25.9386735Z :app:writeDebugSigningConfigVersions (Thread[Execution worker Thread 2,5,main]) started.
+2026-12-19T09:17:26.0058553Z 
+2026-12-19T09:17:26.0087445Z > Task :app:writeDebugSigningConfigVersions
+2026-12-19T09:17:26.0137998Z Caching disabled for task ':app:writeDebugSigningConfigVersions' because:
+2026-12-19T09:17:26.0172037Z   Caching has been disabled for the task
+2026-12-19T09:17:26.0172998Z Task ':app:writeDebugSigningConfigVersions' is not up-to-date because:
+2026-12-19T09:17:26.0173605Z   No history is available.
+2026-12-19T09:17:26.2027122Z 
+2026-12-19T09:17:26.2057532Z > Task :app:processDebugResources FROM-CACHE
+2026-12-19T09:17:26.2067709Z Build cache key for task ':app:processDebugResources' is 8bb1d74030181b3b18e467167fe3869a
+2026-12-19T09:17:26.2097616Z Task ':app:processDebugResources' is not up-to-date because:
+2026-12-19T09:17:26.2127007Z   No history is available.
+2026-12-19T09:17:26.2157359Z Loaded cache entry for task ':app:processDebugResources' with cache key 8bb1d74030181b3b18e467167fe3869a
+2026-12-19T09:17:26.2998971Z 
+2026-12-19T09:17:26.2999963Z > Task :app:mergeExtDexDebug FROM-CACHE
+2026-12-19T09:17:26.3000797Z Build cache key for task ':app:mergeExtDexDebug' is aa353bc58b8628aad45127b700ab2bcd
+2026-12-19T09:17:26.3001362Z Task ':app:mergeExtDexDebug' is not up-to-date because:
+2026-12-19T09:17:26.3002117Z   No history is available.
+2026-12-19T09:17:26.3002711Z Loaded cache entry for task ':app:mergeExtDexDebug' with cache key aa353bc58b8628aad45127b700ab2bcd
+2026-12-19T09:17:27.3998510Z 
+2026-12-19T09:17:27.3999330Z > Task :app:compileDebugKotlin
+2026-12-19T09:17:27.4000808Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/kotlin', not found
+2026-12-19T09:17:27.4001997Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4003214Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/kotlin', not found
+2026-12-19T09:17:27.4004315Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4005330Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/kotlin', not found
+2026-12-19T09:17:27.4006350Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4007665Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/kotlin', not found
+2026-12-19T09:17:27.4008802Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4009913Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/kotlin', not found
+2026-12-19T09:17:27.4011014Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4012098Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/kotlin', not found
+2026-12-19T09:17:27.4014061Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4016106Z Build cache key for task ':app:compileDebugKotlin' is 539291d96465abb508ed7e74f4556cef
+2026-12-19T09:17:27.4017164Z Task ':app:compileDebugKotlin' is not up-to-date because:
+2026-12-19T09:17:27.4017820Z   No history is available.
+2026-12-19T09:17:27.4018564Z The input changes require a full rebuild for incremental task ':app:compileDebugKotlin'.
+2026-12-19T09:17:27.4019464Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/kotlin', not found
+2026-12-19T09:17:27.4020493Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/kotlin', not found
+2026-12-19T09:17:27.4021598Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4022699Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4023786Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/kotlin', not found
+2026-12-19T09:17:27.4024931Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/kotlin', not found
+2026-12-19T09:17:27.4026034Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4027172Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4028419Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/generated/ksp/debug/java', not found
+2026-12-19T09:17:27.4029571Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/kotlin', not found
+2026-12-19T09:17:27.4030620Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4032045Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/kotlin', not found
+2026-12-19T09:17:27.4033204Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4034507Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/kotlin', not found
+2026-12-19T09:17:27.4035668Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/kotlin', not found
+2026-12-19T09:17:27.4037242Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4038466Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4039659Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/kotlin', not found
+2026-12-19T09:17:27.4040873Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/kotlin', not found
+2026-12-19T09:17:27.4042092Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4043293Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4044545Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/generated/ksp/debug/java', not found
+2026-12-19T09:17:27.4045859Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/kotlin', not found
+2026-12-19T09:17:27.4047823Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/kotlin', not found
+2026-12-19T09:17:27.4049081Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4050245Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4051377Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/kotlin', not found
+2026-12-19T09:17:27.4052504Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/kotlin', not found
+2026-12-19T09:17:27.4053611Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4054730Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4055997Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/generated/ksp/debug/java', not found
+2026-12-19T09:17:27.4057473Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/kotlin', not found
+2026-12-19T09:17:27.4058595Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/kotlin', not found
+2026-12-19T09:17:27.4059686Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4060775Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4062175Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/kotlin', not found
+2026-12-19T09:17:27.4063288Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/kotlin', not found
+2026-12-19T09:17:27.4064392Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4065479Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/debug/java', not found
+2026-12-19T09:17:27.4066797Z file or directory '/home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/generated/ksp/debug/java', not found
+2026-12-19T09:17:27.4083567Z Kotlin source files: /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/util/ImageStorageUtil.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/util/RoleplayTextFormatter.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/repository/NocturneRepository.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/model/Models.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/firebase/GoogleAuthHelper.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/firebase/AppCheckInitializer.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/firebase/FirestoreErrorHandler.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/ai/NocturneAiEngine.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/local/PreferencesManager.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/local/LocalDatabase.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/MainActivity.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/ui/components/CommonComponents.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/ui/theme/Theme.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/ui/theme/Color.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/ui/theme/Type.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/ui/NocturneViewModel.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/ui/screens/CharacterEditorScreen.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/ui/screens/ChatScreen.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/ui/screens/PersonaEditorScreen.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/ui/screens/HomeScreen.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/generated/ksp/debug/kotlin/com/example/data/local/PersonaDao_Impl.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/generated/ksp/debug/kotlin/com/example/data/local/ChatMessageDao_Impl.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/generated/ksp/debug/kotlin/com/example/data/local/NocturneDatabase_Impl.kt, /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/generated/ksp/debug/kotlin/com/example/data/local/CharacterDao_Impl.kt
+2026-12-19T09:17:27.4100917Z Java source files: /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/build/generated/source/buildConfig/debug/com/example/BuildConfig.java
+2026-12-19T09:17:27.4102062Z Script source files: 
+2026-12-19T09:17:27.4102545Z Script file extensions: 
+2026-12-19T09:17:27.4103118Z Using Kotlin/JVM incremental compilation
+2026-12-19T09:17:27.4103983Z [KOTLIN] Kotlin compilation 'jdkHome' argument: /usr/lib/jvm/temurin-17-jdk-amd64
+2026-12-19T09:17:27.4104983Z i: Non-incremental compilation will be performed: Unknown inputs changes
+2026-12-19T09:17:38.7002653Z e: file:///home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/firebase/GoogleAuthHelper.kt:51:36 Unresolved reference 'default_web_client_id'.
+2026-12-19T09:17:38.7012240Z e: file:///home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/firebase/GoogleAuthHelper.kt:96:36 Unresolved reference 'default_web_client_id'.
+2026-12-19T09:17:38.7013763Z i: Finished executing kotlin compiler using IN_PROCESS strategy
+2026-12-19T09:17:38.8007154Z 
+2026-12-19T09:17:38.8027560Z > Task :app:compileDebugKotlin FAILED
+2026-12-19T09:17:38.8028520Z gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797671835066.json
+2026-12-19T09:17:38.8998439Z 
+2026-12-19T09:17:38.9046095Z 
+2026-12-19T09:17:38.9047946Z See the complete report at file:///home/runner/work/NocturneRP-ai/NocturneRP-ai/build/reports/configuration-cache/200ag94h4pow038iomwhq11tv/cgsthvby9zmfl5dxp2su6u4bn/configuration-cache-report.html
+2026-12-19T09:17:38.9077212Z FAILURE: Build failed with an exception.
+2026-12-19T09:17:38.9077675Z 
+2026-12-19T09:17:38.9086774Z 
+2026-12-19T09:17:38.9087777Z [Incubating] Problems report is available at: file:///home/runner/work/NocturneRP-ai/NocturneRP-ai/build/reports/problems/problems-report.html
+2026-12-19T09:17:38.9089090Z 32 actionable tasks: 12 executed, 20 from cache
+2026-12-19T09:17:38.9091466Z * What went wrong:
+2026-12-19T09:17:38.9092490Z Execution failed for task ':app:compileDebugKotlin'.
+2026-12-19T09:17:38.9093682Z > A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+2026-12-19T09:17:38.9094791Z    > Kotlin compiler: UNRESOLVED_REFERENCE
+2026-12-19T09:17:38.9095599Z        Kotlin compiler error
+2026-12-19T09:17:38.9096254Z          Unresolved reference 'default_web_client_id'.
+2026-12-19T09:17:38.9097848Z          Location: /home/runner/work/NocturneRP-ai/NocturneRP-ai/app/src/main/java/com/example/data/firebase/GoogleAuthHelper.kt line 51
+2026-12-19T09:17:38.9098783Z 
+2026-12-19T09:17:38.9099008Z * Try:
+2026-12-19T09:17:38.9099488Z > Run with --debug option to get more log output.
+2026-12-19T09:17:38.9100243Z > Run with --scan to get full insights from a Build Scan (powered by Develocity).
+2026-12-19T09:17:38.9101010Z > Get more help at https://help.gradle.org.
+2026-12-19T09:17:38.9101462Z 
+2026-12-19T09:17:38.9101687Z * Exception is:
+2026-12-19T09:17:38.9102485Z org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:compileDebugKotlin'.
+2026-12-19T09:17:38.9103969Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:135)
+2026-12-19T09:17:38.9105355Z 	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:288)
+2026-12-19T09:17:38.9106796Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:133)
+2026-12-19T09:17:38.9108563Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:121)
+2026-12-19T09:17:38.9110442Z 	at org.gradle.api.internal.tasks.execution.ProblemsTaskPathTrackingTaskExecuter.execute(ProblemsTaskPathTrackingTaskExecuter.java:41)
+2026-12-19T09:17:38.9112370Z 	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+2026-12-19T09:17:38.9114177Z 	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+2026-12-19T09:17:38.9115979Z 	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+2026-12-19T09:17:38.9117710Z 	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+2026-12-19T09:17:38.9119332Z 	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+2026-12-19T09:17:38.9127945Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+2026-12-19T09:17:38.9129689Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+2026-12-19T09:17:38.9131220Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+2026-12-19T09:17:38.9132928Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+2026-12-19T09:17:38.9134870Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+2026-12-19T09:17:38.9136784Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+2026-12-19T09:17:38.9138421Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+2026-12-19T09:17:38.9140763Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+2026-12-19T09:17:38.9142421Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+2026-12-19T09:17:38.9143908Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+2026-12-19T09:17:38.9145569Z 	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+2026-12-19T09:17:38.9147313Z 	at org.gradle.execution.plan.DefaultNodeExecutor.executeLocalTaskNode(DefaultNodeExecutor.java:55)
+2026-12-19T09:17:38.9148608Z 	at org.gradle.execution.plan.DefaultNodeExecutor.execute(DefaultNodeExecutor.java:34)
+2026-12-19T09:17:38.9150251Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:355)
+2026-12-19T09:17:38.9152017Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:343)
+2026-12-19T09:17:38.9153902Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:339)
+2026-12-19T09:17:38.9155641Z 	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:84)
+2026-12-19T09:17:38.9157520Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:339)
+2026-12-19T09:17:38.9159545Z 	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:328)
+2026-12-19T09:17:38.9161157Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+2026-12-19T09:17:38.9162414Z 	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+2026-12-19T09:17:38.9163640Z 	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+2026-12-19T09:17:38.9164917Z 	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:47)
+2026-12-19T09:17:38.9218550Z Caused by: org.gradle.workers.internal.DefaultWorkerExecutor$WorkExecutionException: A failure occurred while executing org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork
+2026-12-19T09:17:38.9220740Z 	at org.gradle.workers.internal.DefaultWorkerExecutor$WorkItemExecution.waitForCompletion(DefaultWorkerExecutor.java:289)
+2026-12-19T09:17:38.9222666Z 	at org.gradle.internal.work.DefaultAsyncWorkTracker.lambda$waitForItemsAndGatherFailures$2(DefaultAsyncWorkTracker.java:130)
+2026-12-19T09:17:38.9223986Z 	at org.gradle.internal.Factories$1.create(Factories.java:30)
+2026-12-19T09:17:38.9225160Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.lambda$withoutLocks$2(DefaultWorkerLeaseService.java:344)
+2026-12-19T09:17:38.9226718Z 	at org.gradle.internal.work.ResourceLockStatistics$1.measure(ResourceLockStatistics.java:42)
+2026-12-19T09:17:38.9228046Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:342)
+2026-12-19T09:17:38.9229491Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLocks(DefaultWorkerLeaseService.java:326)
+2026-12-19T09:17:38.9230910Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.withoutLock(DefaultWorkerLeaseService.java:331)
+2026-12-19T09:17:38.9232392Z 	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForItemsAndGatherFailures(DefaultAsyncWorkTracker.java:126)
+2026-12-19T09:17:38.9233897Z 	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForItemsAndGatherFailures(DefaultAsyncWorkTracker.java:92)
+2026-12-19T09:17:38.9235243Z 	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForAll(DefaultAsyncWorkTracker.java:78)
+2026-12-19T09:17:38.9236648Z 	at org.gradle.internal.work.DefaultAsyncWorkTracker.waitForCompletion(DefaultAsyncWorkTracker.java:66)
+2026-12-19T09:17:38.9237843Z 	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:267)
+2026-12-19T09:17:38.9239092Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+2026-12-19T09:17:38.9240467Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+2026-12-19T09:17:38.9242059Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+2026-12-19T09:17:38.9248377Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+2026-12-19T09:17:38.9249825Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+2026-12-19T09:17:38.9255280Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+2026-12-19T09:17:38.9271039Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+2026-12-19T09:17:38.9272438Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:244)
+2026-12-19T09:17:38.9273702Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:227)
+2026-12-19T09:17:38.9275086Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:210)
+2026-12-19T09:17:38.9276546Z 	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:176)
+2026-12-19T09:17:38.9277706Z 	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:110)
+2026-12-19T09:17:38.9278798Z 	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:47)
+2026-12-19T09:17:38.9279833Z 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:64)
+2026-12-19T09:17:38.9280776Z 	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:61)
+2026-12-19T09:17:38.9282122Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+2026-12-19T09:17:38.9283852Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+2026-12-19T09:17:38.9285427Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+2026-12-19T09:17:38.9297017Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+2026-12-19T09:17:38.9298585Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+2026-12-19T09:17:38.9300020Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+2026-12-19T09:17:38.9301396Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+2026-12-19T09:17:38.9302600Z 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:61)
+2026-12-19T09:17:38.9303672Z 	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:47)
+2026-12-19T09:17:38.9304859Z 	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+2026-12-19T09:17:38.9306152Z 	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+2026-12-19T09:17:38.9307456Z 	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+2026-12-19T09:17:38.9308761Z 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:51)
+2026-12-19T09:17:38.9310187Z 	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:29)
+2026-12-19T09:17:38.9311740Z 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:70)
+2026-12-19T09:17:38.9313349Z 	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.executeMutable(RemovePreviousOutputsStep.java:40)
+2026-12-19T09:17:38.9314696Z 	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:25)
+2026-12-19T09:17:38.9316024Z 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:62)
+2026-12-19T09:17:38.9318000Z 	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:27)
+2026-12-19T09:17:38.9319762Z 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+2026-12-19T09:17:38.9321478Z 	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+2026-12-19T09:17:38.9323202Z 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:39)
+2026-12-19T09:17:38.9324688Z 	at org.gradle.internal.execution.steps.ResolveInputChangesStep.executeMutable(ResolveInputChangesStep.java:28)
+2026-12-19T09:17:38.9325936Z 	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:25)
+2026-12-19T09:17:38.9357580Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:192)
+2026-12-19T09:17:38.9358978Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeAndStoreInCache(BuildCacheStep.java:148)
+2026-12-19T09:17:38.9360319Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$4(BuildCacheStep.java:104)
+2026-12-19T09:17:38.9361596Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$executeWithCache$5(BuildCacheStep.java:104)
+2026-12-19T09:17:38.9362634Z 	at org.gradle.internal.Try$Success.map(Try.java:170)
+2026-12-19T09:17:38.9363606Z 	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithCache(BuildCacheStep.java:88)
+2026-12-19T09:17:38.9364751Z 	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$0(BuildCacheStep.java:75)
+2026-12-19T09:17:38.9365608Z 	at org.gradle.internal.Either$Left.fold(Either.java:116)
+2026-12-19T09:17:38.9366559Z 	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+2026-12-19T09:17:38.9367578Z 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:74)
+2026-12-19T09:17:38.9368642Z 	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:49)
+2026-12-19T09:17:38.9369899Z 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+2026-12-19T09:17:38.9371265Z 	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+2026-12-19T09:17:38.9372602Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+2026-12-19T09:17:38.9373919Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+2026-12-19T09:17:38.9375174Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+2026-12-19T09:17:38.9376349Z 	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+2026-12-19T09:17:38.9378045Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+2026-12-19T09:17:38.9379928Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+2026-12-19T09:17:38.9381812Z 	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+2026-12-19T09:17:38.9383703Z 	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+2026-12-19T09:17:38.9385439Z 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+2026-12-19T09:17:38.9417462Z 	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+2026-12-19T09:17:38.9419092Z 	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:63)
+2026-12-19T09:17:38.9420441Z 	at org.gradle.internal.execution.steps.ResolveChangesStep.executeMutable(ResolveChangesStep.java:34)
+2026-12-19T09:17:38.9421831Z 	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:25)
+2026-12-19T09:17:38.9422905Z 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:64)
+2026-12-19T09:17:38.9423896Z 	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:42)
+2026-12-19T09:17:38.9425391Z 	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:77)
+2026-12-19T09:17:38.9427478Z 	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:46)
+2026-12-19T09:17:38.9429267Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:133)
+2026-12-19T09:17:38.9430913Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:64)
+2026-12-19T09:17:38.9432428Z 	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:36)
+2026-12-19T09:17:38.9434078Z 	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+2026-12-19T09:17:38.9435806Z 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+2026-12-19T09:17:38.9437453Z 	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+2026-12-19T09:17:38.9439067Z 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:77)
+2026-12-19T09:17:38.9440931Z 	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.executeMutable(HandleStaleOutputsStep.java:43)
+2026-12-19T09:17:38.9442528Z 	at org.gradle.internal.execution.steps.MutableStep.execute(MutableStep.java:25)
+2026-12-19T09:17:38.9444183Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+2026-12-19T09:17:38.9445562Z 	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:305)
+2026-12-19T09:17:38.9477354Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+2026-12-19T09:17:38.9479008Z 	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+2026-12-19T09:17:38.9480452Z 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+2026-12-19T09:17:38.9481747Z 	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+2026-12-19T09:17:38.9483306Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+2026-12-19T09:17:38.9485129Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+2026-12-19T09:17:38.9487013Z 	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+2026-12-19T09:17:38.9488572Z 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+2026-12-19T09:17:38.9489804Z 	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+2026-12-19T09:17:38.9490873Z 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:44)
+2026-12-19T09:17:38.9491912Z 	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:31)
+2026-12-19T09:17:38.9493043Z 	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:68)
+2026-12-19T09:17:38.9494371Z 	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:132)
+2026-12-19T09:17:38.9495628Z 	... 30 more
+2026-12-19T09:17:38.9526755Z Caused by: org.jetbrains.kotlin.gradle.tasks.CompilationErrorException: Unresolved reference 'default_web_client_id'.
+2026-12-19T09:17:38.9529019Z 	at org.jetbrains.kotlin.gradle.plugin.diagnostics.DefaultCompilerDiagnosticsProblemsReporter.reportCompilerMessage(CompilerDiagnosticsProblemsReporter.kt:63)
+2026-12-19T09:17:38.9531075Z 	at org.jetbrains.kotlin.compilerRunner.btapi.ProblemsApiCompilerMessageRenderer.replayTo(ProblemsApiCompilerMessageRenderer.kt:88)
+2026-12-19T09:17:38.9532889Z 	at org.jetbrains.kotlin.compilerRunner.btapi.BuildToolsApiCompilationWork.execute(BuildToolsApiCompilationWork.kt:251)
+2026-12-19T09:17:38.9534204Z 	at org.gradle.workers.internal.DefaultWorkerServer.execute(DefaultWorkerServer.java:68)
+2026-12-19T09:17:38.9535379Z 	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:64)
+2026-12-19T09:17:38.9536756Z 	at org.gradle.workers.internal.NoIsolationWorkerFactory$1$1.create(NoIsolationWorkerFactory.java:61)
+2026-12-19T09:17:38.9537923Z 	at org.gradle.internal.classloader.ClassLoaderUtils.executeInClassloader(ClassLoaderUtils.java:102)
+2026-12-19T09:17:38.9539200Z 	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.lambda$execute$0(NoIsolationWorkerFactory.java:61)
+2026-12-19T09:17:38.9540332Z 	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:44)
+2026-12-19T09:17:38.9541280Z 	at org.gradle.workers.internal.AbstractWorker$1.call(AbstractWorker.java:41)
+2026-12-19T09:17:38.9542633Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+2026-12-19T09:17:38.9544304Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+2026-12-19T09:17:38.9545818Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+2026-12-19T09:17:38.9567074Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+2026-12-19T09:17:38.9568655Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+2026-12-19T09:17:38.9570109Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+2026-12-19T09:17:38.9571531Z 	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+2026-12-19T09:17:38.9572934Z 	at org.gradle.workers.internal.AbstractWorker.executeWrappedInBuildOperation(AbstractWorker.java:41)
+2026-12-19T09:17:38.9574297Z 	at org.gradle.workers.internal.NoIsolationWorkerFactory$1.execute(NoIsolationWorkerFactory.java:58)
+2026-12-19T09:17:38.9575588Z 	at org.gradle.workers.internal.DefaultWorkerExecutor.lambda$submitWork$0(DefaultWorkerExecutor.java:176)
+2026-12-19T09:17:38.9577193Z 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runExecution(DefaultConditionalExecutionQueue.java:194)
+2026-12-19T09:17:38.9578857Z 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.access$700(DefaultConditionalExecutionQueue.java:127)
+2026-12-19T09:17:38.9580414Z 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner$1.run(DefaultConditionalExecutionQueue.java:169)
+2026-12-19T09:17:38.9581505Z 	at org.gradle.internal.Factories$1.create(Factories.java:30)
+2026-12-19T09:17:38.9582543Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.lambda$withLocksAcquired$0(DefaultWorkerLeaseService.java:269)
+2026-12-19T09:17:38.9583788Z 	at org.gradle.internal.work.ResourceLockStatistics$1.measure(ResourceLockStatistics.java:42)
+2026-12-19T09:17:38.9584987Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocksAcquired(DefaultWorkerLeaseService.java:267)
+2026-12-19T09:17:38.9586248Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:259)
+2026-12-19T09:17:38.9587688Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+2026-12-19T09:17:38.9589208Z 	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:132)
+2026-12-19T09:17:38.9590698Z 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.runBatch(DefaultConditionalExecutionQueue.java:164)
+2026-12-19T09:17:38.9592188Z 	at org.gradle.internal.work.DefaultConditionalExecutionQueue$ExecutionRunner.run(DefaultConditionalExecutionQueue.java:133)
+2026-12-19T09:17:38.9593286Z 	... 2 more
+2026-12-19T09:17:38.9593481Z 
+2026-12-19T09:17:38.9593492Z 
+2026-12-19T09:17:38.9593648Z BUILD FAILED in 29s
+2026-12-19T09:17:38.9999208Z Configuration cache entry stored.
+2026-12-19T09:17:39.4236540Z ##[error]Process completed with exit code 1.
+2026-12-19T09:17:39.4245822Z ##[debug]Finishing: Build Debug APK

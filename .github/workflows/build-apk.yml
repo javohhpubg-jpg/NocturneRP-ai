@@ -64,6 +64,14 @@ jobs:
             echo "Generated fallback debug.keystore"
           fi
 
+      - name: Check Firebase config
+        run: |
+          if [ -f "app/google-services.json" ]; then
+            echo "Found app/google-services.json"
+          else
+            echo "::warning::app/google-services.json topilmadi. APK yig‘iladi, lekin AI chat va Google bilan kirish ishlashi uchun ushbu faylni GitHub'dagi app/ papkasiga qo‘shing."
+          fi
+
       - name: Grant execute permission for gradlew
         run: chmod +x ./gradlew
 
