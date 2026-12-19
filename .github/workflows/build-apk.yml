@@ -10,15 +10,6 @@ on:
       - main
       - master
   workflow_dispatch:
-    inputs:
-      build_type:
-        description: 'APK turi (debug yoki release)'
-        required: true
-        default: 'debug'
-        type: choice
-        options:
-          - debug
-          - release
 
 concurrency:
   group: build-apk-${{ github.ref }}
@@ -72,44 +63,12 @@ jobs:
         run: chmod +x ./gradlew
 
       - name: Build Debug APK
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.build_type == 'debug' }}
         run: ./gradlew assembleDebug --no-daemon --stacktrace
 
       - name: Upload Debug APK
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.build_type == 'debug' }}
         uses: actions/upload-artifact@v4
         with:
-          name: Nocturne-RP-debug-apk
+          name: Nocturne-RP-apk
           path: app/build/outputs/apk/debug/*.apk
-          if-no-files-found: error
-          retention-days: 30
-
-      - name: Prepare release keystore
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.build_type == 'release' }}
-        env:
-          RELEASE_KEYSTORE_BASE64: ${{ secrets.RELEASE_KEYSTORE_BASE64 }}
-          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: |
-          if [ -z "$RELEASE_KEYSTORE_BASE64" ] || [ -z "$STORE_PASSWORD" ] || [ -z "$KEY_PASSWORD" ]; then
-            echo "::error::Release APK uchun GitHub Secrets ichida RELEASE_KEYSTORE_BASE64, STORE_PASSWORD va KEY_PASSWORD qo‘shilishi kerak."
-            exit 1
-          fi
-          echo "$RELEASE_KEYSTORE_BASE64" | tr -d '\n\r ' | base64 -d > "${GITHUB_WORKSPACE}/my-upload-key.jks"
-
-      - name: Build Release APK
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.build_type == 'release' }}
-        env:
-          KEYSTORE_PATH: ${{ github.workspace }}/my-upload-key.jks
-          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
-        run: ./gradlew assembleRelease --no-daemon --stacktrace
-
-      - name: Upload Release APK
-        if: ${{ github.event_name == 'workflow_dispatch' && inputs.build_type == 'release' }}
-        uses: actions/upload-artifact@v4
-        with:
-          name: Nocturne-RP-release-apk
-          path: app/build/outputs/apk/release/*.apk
           if-no-files-found: error
           retention-days: 30
